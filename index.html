@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SwasthyaSetu — AI Healthcare Navigator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navbar -->
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <button id="menuToggleBtn" class="icon-btn mobile-only" aria-label="Open menu" type="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <a href="#/" class="brand">
+          <span class="brand-logo" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <span class="brand-text">
+            <strong id="brandName">SwasthyaSetu</strong>
+            <small id="brandTagline">AI Healthcare Navigator</small>
+          </span>
+        </a>
+      </div>
+
+      <div class="topbar-right">
+        <span id="modeBadge" class="status-pill status-offline" title="Runs locally in your browser when FastAPI backend is not connected">
+          ● Local Rule Engine
+        </span>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" data-lang="en" class="lang-btn active">EN</button>
+          <button type="button" data-lang="hi" class="lang-btn">हिं</button>
+          <button type="button" data-lang="hinglish" class="lang-btn">Hinglish</button>
+        </div>
+        <a href="#/auditor" class="btn btn-primary btn-sm hide-xs" id="topCtaBtn">Check My Estimate</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden no-print"></div>
+
+  <!-- App Shell -->
+  <div class="app-shell">
+    <!-- Sidebar (hidden on landing page on desktop, slide-over drawer on mobile) -->
+    <aside id="sidebar" class="sidebar no-print">
+      <div class="sidebar-mobile-head">
+        <strong>SwasthyaSetu</strong>
+        <button id="drawerCloseBtn" class="icon-btn" type="button" aria-label="Close menu">✕</button>
+      </div>
+      <nav id="sideNav" class="side-nav"></nav>
+      <div class="sidebar-note">
+        <strong>Transparency First</strong>
+        <p>We help families ask informed questions before signing — never accusing hospitals or replacing a doctor.</p>
+      </div>
+    </aside>
+
+    <!-- Main Content Outlet -->
+    <main id="appMain" class="app-main"></main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer no-print">
+    <div class="footer-inner">
+      <p><strong>SwasthyaSetu</strong> — Independent AI Healthcare Navigator. Completeness Score ≠ hospital quality or price fairness.</p>
+      <div class="footer-links">
+        <a href="#/privacy">Privacy Center</a>
+        <a href="#/admin">Admin Portal</a>
+        <span class="emergency-tag">Emergency: 108 / 112</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden no-print" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
