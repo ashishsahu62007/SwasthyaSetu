@@ -2,9 +2,9 @@
 
 **Live Demo: https://ashishsahu62007.github.io/SwasthyaSetu/
 
-**Live Video Link:
+**Live Video Link: https://drive.google.com/file/d/1oxqJohPL-iD0Aoe0AkNhguVkoku5DLHs/view?usp=drivesdk
 
-**Live PDF Link: 
+**Live PDF Link: https://drive.google.com/file/d/1ExysLAyW6YInb2uehG9gJ9mnOwYXDTX7/view?usp=drivesdk
 
 **SwasthyaSetu** is an independent AI Healthcare Navigator designed to bring **Transparency First** to medical billing and hospital estimates. We help families review treatment estimates and ask informed questions before signing—without accusing hospitals or replacing medical professionals.
 
