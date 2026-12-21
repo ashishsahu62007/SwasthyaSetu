@@ -1,7 +1,9 @@
 # 🏥 SwasthyaSetu — AI Healthcare Navigator
 
 **Live Demo: https://ashishsahu62007.github.io/SwasthyaSetu/
-**Live Video Link: 
+
+**Live Video Link:
+
 **Live PDF Link: 
 
 **SwasthyaSetu** is an independent AI Healthcare Navigator designed to bring **Transparency First** to medical billing and hospital estimates. We help families review treatment estimates and ask informed questions before signing—without accusing hospitals or replacing medical professionals.
